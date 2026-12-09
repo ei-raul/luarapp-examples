@@ -1,0 +1,11 @@
+[app]
+id = "descreve-imagem"
+name = "Lente Mágica — Descrição de Imagens"
+description = "Envie uma imagem (JPEG, PNG, WebP ou GIF) e receba uma descrição em linguagem natural gerada pelo Qwen via Groq."
+version = "0.2.0"
+
+[connections]
+groq = { type = "http" }
+
+[ui]
+entry = "ui/index.html"
